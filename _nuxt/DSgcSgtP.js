@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as n}from"./CRK_QhtF.js";import{Lt as o,Os as t,Ts as i}from"./DRUlJFtf.js";function r(r){const e=r&&function(o){const t=n().matchTag(String(o.type));return i().isDark?o.new_icon?.deep||t?.new_icon?.deep||o.icon:o.new_icon?.light||t?.new_icon?.light||o.icon_light||t?.icon_light||o.icon}(r);return e&&"unknown"!==e?`${t().token_logo_url}address_portrait/${e}`:o}export{r as t};

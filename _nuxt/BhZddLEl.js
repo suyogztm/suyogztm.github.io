@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{f as s}from"./77MutDrg.js";import{B as a,E as t,Ht as o,P as r,tt as e,w as m,wt as c}from"./C8gzw2uc.js";import{t as p}from"./CnNLdmra.js";a(),c();var d=r({__name:"[code]",setup(a){const r=s(),c=m(()=>String(r.params.code||""));return(s,a)=>(e(),t(p,{code:o(c)},null,8,["code"]))}});export{d as default};

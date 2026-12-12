@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{o as t}from"./DxzbQr_7.js";function a(a){const n=new t(a),o=JSON.parse(n.formatJson());return o.forEach(t=>{"function"!==t.type||t.stateMutability||(t.stateMutability="nonpayable")}),o}export{a as t};

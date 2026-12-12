@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{v as i}from"./DnSh-t_Q.js";import{t}from"./D0Xi0hGv.js";var o=i("position",()=>{const i=t({prefix:"position",defaultFixedWidth:300});return{...i,visible:i.visible,positionBoundingRect:i.boundingRect}});export{o as t};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{v as e}from"./DnSh-t_Q.js";import{t}from"./D0Xi0hGv.js";var i=e("favToken",()=>{const e=t({prefix:"favToken",defaultFixedWidth:300});return{...e,visible:e.visible,favTokenBoundingRect:e.boundingRect}});export{i as t};
