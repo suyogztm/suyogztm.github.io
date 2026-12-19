@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n as e}from"./CDv3Teb_.js";import{En as t,g as n}from"./BE8L_o33.js";var r=null;function i(e){return r??=document.createElement(`canvas`).getContext(`2d`),r?(r.font=`500 13px ${getComputedStyle(document.body).fontFamily}`,r.measureText(e).width):e.length*9}var a=28,o=44,s=50,c=4;function l(r,l){let{t:u}=e();return n(()=>{let e=Math.max(i(u(`copyTrade`)),i(u(`copiedTrade`))),n=a+t(r)*o+s+e+c;return Math.max(Math.ceil(n),t(l))})}export{l as t};
