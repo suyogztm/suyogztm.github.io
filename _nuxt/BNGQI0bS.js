@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{o as e}from"./CHky4Ypo.js";import{qs as t}from"./DSt223D6.js";function n(n){let{$api:r}=e();return r(`${t}/group_counts`,{method:`get`,query:n?{chain:n}:{}})}export{n as t};
