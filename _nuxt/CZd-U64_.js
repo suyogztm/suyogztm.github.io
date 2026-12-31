@@ -1,0 +1,1 @@
+var e={width:16,height:16,body:`<g fill="none"><circle cx="8" cy="8" r="8" fill="currentColor" fill-opacity=".2"/><rect width="8" height="1.5" x="4" y="7.25" fill="currentColor" rx=".75"/></g>`};export{e as default};

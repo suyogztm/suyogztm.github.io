@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./3L1hMxP9.js";var t=`device_id`;function n(){try{return localStorage.getItem(t)||``}catch{return``}}async function r(){let r=n();if(r)return r;let i=await(await e(()=>import(`./CqL682xq.js`).then(e=>e.default),[],import.meta.url)).load({monitoring:!1}).then(e=>e.get()).then(e=>e.visitorId);try{localStorage.setItem(t,i)}catch{}return i}export{r as n,n as t};

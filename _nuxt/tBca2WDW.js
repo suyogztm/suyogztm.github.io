@@ -1,0 +1,1 @@
+var e=`data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3ccircle%20cx='8'%20cy='8'%20r='8'%20fill='currentColor'%20fill-opacity='0.2'/%3e%3crect%20x='4'%20y='7.25'%20width='8'%20height='1.5'%20rx='0.75'%20fill='currentColor'/%3e%3c/svg%3e`;export{e as default};

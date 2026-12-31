@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{o as e}from"./CZ3LjZBB.js";import{T as t}from"./D050oBee.js";function n(e,n){return e&&(e===`So11111111111111111111111111111111111111112`||n===`solana`&&e.toLowerCase?.()===`so11111111111111111111111111111111111111112`?t:e)}function r(t){let{$api:r}=e();return r(`/aveswap/v1/swap/getAmountOut`,{method:`post`,body:{...t,inTokenAddress:n(t.inTokenAddress,t.chain),outTokenAddress:n(t.outTokenAddress,t.chain)}})}export{n,r as t};

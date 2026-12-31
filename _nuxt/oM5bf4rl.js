@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,da as t,oa as n,tn as r,zr as i}from"./vWMy43bc.js";function a(e){let t=r(),n=i().walletsForChain(e);return t.evmAddress&&(!n.length||n.includes(t.evmAddress))?t.evmAddress:n[0]||t.evmAddress||``}function o(e){let t=r(),n=a(e);return(t.walletList?.find?.(e=>e.evmAddress===n))?.addresses?.find?.(t=>t?.chain===e)?.address||t.userInfo?.addresses?.find?.(t=>t?.chain===e)?.address||``}function s(i,a){return a&&r().walletList?.find?.(r=>t(n(i,r?.addresses)?.address,a,i)||e(i)&&t(r?.evmAddress,a,i))?.name||``}export{o as n,a as r,s as t};
